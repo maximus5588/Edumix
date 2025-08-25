@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .card {
+            width: 200px;
+            height: 150px;
+            margin: 10px;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .blue {
+            border: 2px solid #3498db;
+        }
+
+        .green {
+            border: 2px solid #2ecc71;
+        }
+
+        .orange {
+            border: 2px solid #e67e22;
+        }
+
+        .purple {
+            border: 2px solid #9b59b6;
+        }
+
+        /* Optional: Hover effects */
+        .blue:hover {
+            background-color: #3498db;
+            color: white;
+        }
+
+        .green:hover {
+            background-color: #2ecc71;
+            color: white;
+        }
+
+        .orange:hover {
+            background-color: #e67e22;
+            color: white;
+        }
+
+        .purple:hover {
+            background-color: #9b59b6;
+            color: white;
+        }
+        .card {
+            background-color: 
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+          }
+          
+          .card h2 {
+            margin: 0;
+            font-size: 24px;
+          }
+          
+          /* Hover effect for a better UI */
+          .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+          }
+          
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="card blue" onclick="window.location.href='./editprofile'">
+        <i class="fas fa-user-edit fa-3x"></i>
+        <h2>Edit Profile</h2>
+    </div>
+    <div class="card green" onclick="window.location.href='#'">
+        <i class="fas fa-chalkboard-teacher fa-3x"></i>
+        <h2>View Classes</h2>
+    </div>
+    <div class="card orange" onclick="window.location.href='./live'">
+        <i class="fas fa-video fa-3x"></i>
+        <h2>Live Sessions</h2>
+    </div>
+    <div class="card purple" onclick="window.location.href='./feedback'">
+        <i class="fas fa-comment-alt fa-3x"></i>
+        <h2>Send / View Feedback </h2>
+        
+    </div>
+    <div class="card red" onclick="window.location.href='./'">
+        <h2>Home</h2>
+    </div>
+    
+    
+</div>
+
+
+</body>
+</html>

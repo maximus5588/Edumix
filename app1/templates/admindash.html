@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .navbar {
+            background-color: white;
+            border-bottom: 2px solid #e67e22; /* Orange border color */
+            box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1); /* Drop shadow */
+            padding: 10px 20px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            width: 200px;
+            height: 150px;
+            margin: 10px;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 2px solid #e67e22; /* Orange border color */
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+            background-color: #e67e22; /* Orange hover background color */
+            color: white; /* Text color on hover */
+        }
+
+        .card h2 {
+            margin: 0;
+        }
+
+        .card svg {
+            width: 50px;
+            height: 50px;
+            fill: #e67e22; /* Orange icon color */
+            margin-bottom: 10px;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="navbar">
+    <h1 style="margin: 0; color: #e67e22;">Admin Dashboard</h1>
+</div>
+<br><br>
+
+<div class="container">
+    <div class="card" onclick="window.location.href='./manageteacher'">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M0 0h24v24H0z" fill="none"/><path d="M13 2H7c-1.1 0-1.99.9-1.99 2L5 20c0 1.1.89 2 1.99 2H17c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2h-4zm-1 16h-2v-2h2v2zm0-4h-2v-6h2v6z"/></svg>
+        <h2>Manage Teacher</h2>
+    </div>
+    <div class="card" onclick="window.location.href='./managevideo'">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M0 0h24v24H0z" fill="none"/><path d="M10 3v3h11v12h-3v3H6v-3H3V6h3V3h7zm0 9V6h11v6h-3v-3h-5v3h-3z"/></svg>
+        <h2>Manage Videos</h2>
+    </div>
+    <div class="card" onclick="window.location.href='./managecategory'">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M0 0h24v24H0z" fill="none"/><path d="M12 3c4.97 0 9 4.03 9 9s-4.03 9-9 9-9-4.03-9-9 4.03-9 9-9m0 2c-3.87 0-7 3.13-7 7s3.13 7 7 7 7-3.13 7-7-3.13-7-7-7zm-2 8h4v6h-4v-6z"/></svg>
+        <h2>Manage Category</h2>
+    </div>
+    <div class="card" onclick="window.location.href='managecourse'">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M0 0h24v24H0z" fill="none"/><path d="M5 3h14c.55 0 1 .45 1 1v16c0 .55-.45 1-1 1H5c-.55 0-1-.45-1-1V4c0-.55.45-1 1-1zm5 2v2h4V5h-4zM7 9h10V7H7v2zm0 4h10v-2H7v2zm0 4h7v-2H7v2z"/></svg>
+        <h2>Manage Course</h2>
+    </div>
+    <div class="card" onclick="window.location.href='managefeedback'">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M0 0h24v24H0z" fill="none"/><path d="M5 3h14c.55 0 1 .45 1 1v16c0 .55-.45 1-1 1H5c-.55 0-1-.45-1-1V4c0-.55.45-1 1-1zm5 2v2h4V5h-4zM7 9h10V7H7v2zm0 4h10v-2H7v2zm0 4h7v-2H7v2z"/></svg>
+        <h2>Manage Feedback</h2>
+     
+            
+        
+    </div>
+    <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+    <a class="btn btn-primary py-2 px-4 ml-auto d-none d-lg-block" href="./">Logout</a>
+    </div>
+    
+</div>
+
+</body>
+</html>
